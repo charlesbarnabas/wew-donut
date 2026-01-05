@@ -1,0 +1,32 @@
+{
+  "name": "api-gateway",
+  "version": "1.0.0",
+  "description": "API Gateway for Food Delivery System (GROUP6-SI4702-IAE)",
+  "main": "api-gateway.js",
+  "scripts": {
+    "start": "node api-gateway.js",
+    "dev": "nodemon api-gateway.js"
+  },
+  "keywords": [
+    "api-gateway",
+    "food-delivery"
+  ],
+  "type": "module",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@apollo/server": "^5.2.0",
+    "apollo-server-express": "^3.13.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "graphql": "^16.12.0",
+    "http-proxy-middleware": "^2.0.6",
+    "morgan": "^1.10.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
